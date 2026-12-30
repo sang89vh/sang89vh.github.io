@@ -1,0 +1,15 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mjudio.musicvideomaker",
+      "sha256_cert_fingerprints": [
+        "50:9C:F9:87:18:37:62:35:DB:8E:F0:7B:EF:81:7E:90:9E:DE:95:62:52:E2:3A:12:41:18:8D:FD:DD:17:6F:34",
+        "B9:B6:2C:1C:4B:81:AC:4A:40:09:D4:44:21:87:63:E9:B0:83:55:0D:A1:8A:43:58:ED:10:38:B2:B2:5A:78:B5",
+        "1D:23:31:70:98:F9:99:7D:B5:21:5E:B8:0B:03:D4:F6:ED:AB:B7:96:4B:BF:08:35:CC:D7:78:39:4B:93:D0:96",
+        "C9:7C:4D:9F:6E:4E:27:8A:67:E5:E2:13:68:01:8B:BC:EF:64:F9:31:F6:67:D0:64:BD:12:BF:8B:7E:F4:A4:E7"
+      ]
+    }
+  }
+]
